@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hello!👋,  I'm Joshua Ejiyooye, I'm from Redeemer's University of Nigeria taking BEng in Computer Engineering 
+Hello!👋,  I'm Joshua Ejiyooye.
 
 I have a huge interest in PC development💻, web development🌐 and 🔐Blockchain technology. Currently learning Javascript and will proceed to learn ReactJS, NodeJS, NextJS, Solidity and Rust.
 
