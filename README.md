@@ -7,7 +7,7 @@ I have a huge interest in PC development💻, web development🌐 and 🔐Blockc
 I love to join different community and competitions that involve sharing ideas and creating something for the society!
 
 Skils:
-Blockchain Researcher | Community Management | Web Development | Systems Engineering
+Blockchain Researcher | Full-Stack Development | Systems Engineering | Leadership | 
 
 Tools:
 <div align="left">
@@ -38,8 +38,7 @@ Tools:
 ###
 
 - 🔭 I’m currently working on this page
-- 🌱 I’m currently learning JavaScript
-- 🤔 I’m looking for help with creating a blockchain payment system
+- 🌱 I’m currently learning C-Programming
 - 😄 Pronouns: he/him
 - Reach me 👇
 <div align="left">
@@ -66,4 +65,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- 🤔 I’m looking for help with creating a blockchain payment system
 -->
