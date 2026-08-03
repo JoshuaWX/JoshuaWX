@@ -31,6 +31,8 @@ Tools:
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"  height="40" alt="vite logo"/>
   <img width="12" />
+  <a href="https://www.credly.com/badges/535ba8cd-c0c1-4507-bfad-406d0536b073/public_url"><img height="45" alt="ai-skills-fest-2026" src="https://github.com/user-attachments/assets/fc4c73d1-407e-438b-8dbf-72729ec49326" /></a>
+  <img width="12" />
  
 </div>
 
