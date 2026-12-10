@@ -1,71 +1,180 @@
-## Hi there 👋
 
-Hello!👋,  I'm Joshua Ejiyooye.
+<!-- ===================================================== -->
+<!--                    JOSHUA WX                           -->
+<!-- ===================================================== -->
 
-I have a huge interest in PC development💻, web development🌐 and 🔐Blockchain technology. Currently learning C Programming Solidity and Rust.
 
-I love to join different community and competitions that involve sharing ideas and creating something for the society!
+<div align="center">
 
-Skils:
-Blockchain Researcher | Full-Stack Development | Systems Engineering | Leadership | 
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080710,45:24103F,100:6036A5&height=250&section=header&text=JOSHUA%20EJIYOOYE&fontSize=46&fontColor=F5F0FF&fontFamily=Orbitron&fontAlignY=38&desc=Somewhere%20between%20silicon%20and%20biology.&descSize=16&descColor=C4B5FD&descAlignY=58&animation=fadeIn" width="100%" />
 
-Tools:
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"  height="40" alt="Typescript logo" />
-  <img width="12" />      
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="40" alt="c logo"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" alt="next-js logo"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"  height="40" alt="vite logo"/>
-  <img width="12" />
-  <a href="https://www.credly.com/badges/535ba8cd-c0c1-4507-bfad-406d0536b073/public_url"><img height="45" alt="ai-skills-fest-2026" src="https://github.com/user-attachments/assets/fc4c73d1-407e-438b-8dbf-72729ec49326" /></a>
-  <img width="12" />
- 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Exploring+Biomedical+Circuits+%26+Systems;Interested+in+Embedded+Hardware+%26+Healthcare;Building+things+that+matter." />
+
 </div>
 
+---
 
-###
+<div align="center">
 
-- 🔭 I’m currently working on this page
-- 🌱 I’m currently learning C-Programming
-- 😄 Pronouns: he/him
-- Reach me 👇
-<div align="left">
-  <a href= "https://www.linkedin.com/in/joshua-ejiyooye-6abb6830a">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  /> </a>
-  <a href= "https://x.com/gh0stchad">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  /> </a>
-  <a href = "https://discord.com/invite/9Y3xWYN2">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  /> </a>
+### `01 — THE PERSON BEHIND THE CODE`
+
 </div>
 
-###
+I'm Joshua, a Computer Engineering student at **Redeemer's University, Nigeria**.
 
-<!--
-**JoshuaWX/JoshuaWX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in the space where electronics, computing and biology meet. I want to understand how we can use engineering to build better healthcare technologies, from intelligent sensing systems to biomedical hardware.
 
-Here are some ideas to get you started:
+I enjoy experimenting, participating in engineering competitions, exploring research and turning ideas into working projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- 🤔 I’m looking for help with creating a blockchain payment system
--->
+I'm still learning, building and figuring out where the next interesting problem takes me.
+
+---
+
+<div align="center">
+
+### `02 — WHAT INTERESTS ME`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01. Biomedical Systems**
+
+Biosensors, biomedical circuits, medical electronics and biomedical signal processing.
+
+</td>
+<td width="50%" valign="top">
+
+**02. Embedded Engineering**
+
+Microcontrollers, embedded systems, hardware-software integration and low-power electronics.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03. Computer Architecture**
+
+Digital logic, processor architecture, FPGA, HDL and VLSI design.
+
+</td>
+<td width="50%" valign="top">
+
+**04. Healthcare Technology**
+
+Engineering practical solutions for health monitoring, early detection and medical research.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `03 — MY TECH STACK`
+
+*Tools I've worked with and technologies I use.*
+
+<br/>
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark" />
+
+<br/><br/>
+
+**DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,supabase,git,github,vscode&theme=dark" />
+
+<br/><br/>
+
+**HARDWARE & CREATIVE TECHNOLOGY**
+
+<img src="https://skillicons.dev/icons?i=arduino,unity&theme=dark" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `04 — CURRENTLY EXPLORING`
+
+</div>
+
+- Biomedical Circuits and Systems (BioCAS)
+- Embedded hardware for healthcare applications
+- Biomedical signal processing
+- Digital electronics and computer architecture
+- FPGA, HDL and VLSI design
+- Hardware applications of intelligent computing
+
+---
+
+<div align="center">
+
+### `05 — MILESTONES`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+**🏆 Winning Team**
+
+<br/>
+
+<sub>XR & AI Genomics Hackathon 2026</sub>
+
+</td>
+</tr>
+</table>
+
+
+<div align="center">
+
+### `06 — GITHUB ACTIVITY`
+
+<br/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=JoshuaWX&show_icons=true&hide_border=true&bg_color=080710&title_color=A78BFA&icon_color=9B72E8&text_color=DDD6FE&rank_icon=github" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JoshuaWX&layout=compact&langs_count=10&hide_border=true&bg_color=080710&title_color=A78BFA&text_color=DDD6FE" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=JoshuaWX&hide_border=true&background=080710&stroke=39206B&ring=A78BFA&fire=C4B5FD&currStreakLabel=A78BFA&sideLabels=DDD6FE&dates=8B849B" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `07 — LET'S CONNECT`
+
+I'm always interested in meeting people who enjoy building, researching and exploring ideas at the intersection of engineering and technology.
+
+<a href="https://www.linkedin.com/in/joshua-ejiyooye-6abb6830a">LinkedIn</a> ·
+<a href="https://x.com/thejoshuwax">X</a> ·
+<a href="https://github.com/JoshuaWX">GitHub</a>
+
+<br/><br/>
+
+**Building. Learning. Experimenting.**
+
+<sub>One idea, one circuit, one line of code at a time.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39206B,50:19102B,100:080710&height=110&section=footer" width="100%" />
+
+</div>
