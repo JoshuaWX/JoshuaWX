@@ -163,8 +163,8 @@ Engineering practical solutions for health monitoring, early detection and medic
 
 I'm always interested in meeting people who enjoy building, researching and exploring ideas at the intersection of engineering and technology.
 
-<a href="https://www.linkedin.com/in/joshua-ejiyooye-6abb6830a">LinkedIn</a> ·
-<a href="https://x.com/thejoshuwax">X</a> ·
+<a href="https://www.linkedin.com/in/joshuaejiyooye">LinkedIn</a> ·
+<a href="https://x.com/thejoshuawx">X</a> ·
 <a href="https://github.com/JoshuaWX">GitHub</a>
 
 <br/><br/>
